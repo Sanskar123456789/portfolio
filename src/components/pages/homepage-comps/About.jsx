@@ -14,26 +14,24 @@ const About = () => {
         </div>
 
         <p className="mb-4 py-6">
-          Hey! I'm Sanskar and My expertise lies in crafting intuitive and
-          responsive user interfaces using HTML, CSS, and JavaScript, with a
-          strong proficiency in modern frameworks like React, Next.js and
-          Angular. On the back-end, I have solid experience with Node.js,
-          Express, and databases such as MongoDB and MySQL. This blend of
-          front-end and back-end skills allows me to build robust and seamless
-          full-stack applications.
+          Hey! I'm Sanskar, a Full Stack Engineer based in Hyderabad. On the
+          back end I build REST APIs, WebSocket services and ETL pipelines with
+          Node.js, Express, Microsoft SQL Server and MongoDB. On the front end
+          I've shipped production work in React, Next.js, Angular, Svelte and
+          Web Components, including accessible design-system components built
+          to WCAG 2.1 AA.
         </p>
 
         <p>
-          Thanks to my creativity, my attention to detail and my determination,
-          I realized that I have a great talent for developing web applications.
-          I am fascinated by this great world of technologies and possibilities,
-          and I am sure that I will be able to create incredible projects both
-          professionally and personally with you.
+          I've worked in regulated banking delivery, led a team of four
+          engineers, and recently built a RAG document Q&A system from scratch
+          in Node.js. I'm open to relocating to the Netherlands, Germany,
+          Singapore or the UAE.
         </p>
       </div>
 
       <ScrollLink
-        to="Projects"
+        to="Experience"
         smooth
         duration={500}
         className="absolute bottom-2 -left-full md:left-1/2 md:-translate-x-1/2 cursor-pointer hover:text-primary-color"

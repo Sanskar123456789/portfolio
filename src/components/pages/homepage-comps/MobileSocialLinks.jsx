@@ -31,7 +31,7 @@ const MobileSocialLinks = () => {
                     <HiOutlineMail size={20} /> Mail
                 </>
             ),
-            href: 'mailto:sanskar.agarwal91@gmail.com'
+            href: 'mailto:sanskar.nav02@gmail.com'
         },
         {
             id: 4,

@@ -17,7 +17,7 @@ const Education = () => {
           </h2>
           <p className="py-6">
             I hold a Bachelor of Computer Application (BCA) degree from the
-            University of Lucknow, where I graduated in 2022 with a CGPA of 6.8.
+            University of Lucknow, where I graduated in 2022.
             During my time at the university, I gained a strong foundation in
             computer science principles and practical skills, which have been
             instrumental in my journey as a full-stack developer. The rigorous

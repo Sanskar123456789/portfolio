@@ -11,15 +11,14 @@ const Home = () => {
             I'm Sanskar Agarwal
           </h1>
           <h2 className="rounded-md bg-primary-color/20 max-w-max px-6 inline text-xl md:text-3xl lg:text-4xl font-semibold text-white">
-            Full Stack Developer
+            Full Stack Engineer
           </h2>
           <p className="text-gray-300 py-4 max-x-md text-justify">
-            Experienced Software Developer with a focus on Frontend Development
-            and intermediate Backend skills, boasting over 2 years of industry
-            experience. Proficient across multiple platforms, languages, and
-            frameworks. Known for developing responsive and intuitive web
-            applications with a keen emphasis on user experience. Additionally,
-            possesses hands-on experience in API development.{" "}
+            Full Stack Engineer with nearly 4 years of experience building web
+            applications with TypeScript, React, Next.js, Node.js, Express and
+            Microsoft SQL Server. Currently at Lloyds Technology Centre,
+            building ETL pipelines for financial data, CI/CD pipelines and
+            accessible components for the bank's React design system.
           </p>
 
           <div className="hidden desktop:flex">
