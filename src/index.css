@@ -23,7 +23,6 @@ body {
   font-family: var(--font);
   font-size: 17px;
   line-height: 1.6;
-  font-feature-settings: "tnum" 1;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -59,6 +58,7 @@ b { font-weight: 700; }
 .seg-name { font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; font-size: 15px; }
 .seg-len { font-size: 13px; opacity: .85; white-space: nowrap; }
 .short { display: none; }
+.dates, .seg-len, .ticks { font-variant-numeric: tabular-nums; }
 .ticks { position: relative; height: 28px; margin-top: 8px; color: var(--slate); font-size: 13px; }
 .ticks span { position: absolute; top: 0; border-left: 1px solid var(--rule); padding-left: 6px; }
 
