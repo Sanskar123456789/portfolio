@@ -1,50 +1,20 @@
-# Frontend Developer Portfolio - Diego Téllez
+# Sanskar Agarwal | Developer Portfolio
 
-This is my 2023 portfolio. Here you can download my resume and check out all the relevant information about the projects I've done and the technologies I work with.
+My personal portfolio site: **https://portfolio-xi-azure-99.vercel.app/**
 
-## Design
+It covers my background, projects, the technologies I work with, education and contact details.
 
-![Scremshot](https://imgur.com/oYVnpcK.png)
+## Built with
+- React and Vite
+- Tailwind CSS
+- react-router-dom, react-scroll, tsParticles, SweetAlert2, axios
+- Deployed on Vercel
 
-![Screamshot](https://imgur.com/Th9089F.png)
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-
-
-**Do you want me to design a portfolio like this for you? Do not hesitate to contact me.**
-[Go to my portfolio](https://github.com/oscar91511/portfolio "portfolio"). 
-
-## Sections
-
-- #### Home
-- #### About
-- #### Projects
-- #### Technologies
-- #### Contact
-  
-
-## Technologies
-
-- #### React JS
-- #### Tailwind CSS
-
-## Libraries
-
-- #### react-router-dom
-- #### sweetalert2
-- #### axios
-- #### react-icons
-- #### react-scroll
-- #### tsparticles
-
-
-
-## Contributing
-
-Pull requests are welcome. For major changes, please open an issue first
-to discuss what you would like to change.
-
-Please make sure to update tests as appropriate.
-
-## License
-
-[MIT](https://choosealicense.com/licenses/mit/)
+## Credits
+Based on the open-source portfolio template by [oscar91511](https://github.com/oscar91511/portfolio), released under the MIT licence.
