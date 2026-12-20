@@ -31,7 +31,7 @@ const SocialLinks = () => {
                 Mail <HiOutlineMail size={30} />
                 </>
             ),
-            href: 'mailto:sanskar.agarwal91@gmail.com'
+            href: 'mailto:sanskar.nav02@gmail.com'
         },
         {
             id: 4,

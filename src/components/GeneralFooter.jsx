@@ -12,7 +12,7 @@ const GeneralFooter = () => {
                 </a>
             </div>
 
-            <p className='md:order-2'>• Copyright ©2023 | All rights reserved • </p>
+            <p className='md:order-2'>• Copyright ©{new Date().getFullYear()} | All rights reserved • </p>
             <p>@sanskar_agarwal</p>
         </footer>
     )

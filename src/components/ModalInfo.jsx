@@ -30,6 +30,15 @@ export function ModalInfo({ SelectedProject, closeModal }) {
               <span>{SelectedProject.technologies} </span>
             </li>
 
+            {SelectedProject.link && (
+              <li>
+                <span className="text-primary-color">Code: </span>
+                <a href={SelectedProject.link} target="_blank" rel="noreferrer" className="underline">
+                  {SelectedProject.link.replace("https://", "")}
+                </a>
+              </li>
+            )}
+
           </ul>
         </div>
 
